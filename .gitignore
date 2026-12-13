@@ -1,0 +1,21 @@
+# Secretos
+.env
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Temporales de Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
